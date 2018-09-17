@@ -6,6 +6,7 @@ Use flags:
 
 #define SLIP_ARCH_CONF_USB            1 /** SLIP over UART by default */
 
-#define DBG_CONF_USB                  1 /** All debugging over UART by default */`
+#define DBG_CONF_USB                  1 /** All debugging over UART by default */
+`
 
 
